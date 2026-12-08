@@ -2,6 +2,7 @@ from faker import Faker
 import pandas as pd
 import random
 from datetime import date
+import numpy as np
 
 fake = Faker('pt_BR')
 
@@ -72,6 +73,13 @@ def extrair_vendas(df_clientes, n=10000):
 
     indices = df_vendas.sample(frac=0.005).index
     df_vendas.loc[indices, 'quantidade'] = None
+    
+    duplicatas = df_vendas.sample(frac=0.001)
+
+    df_vendas = pd.concat(
+    [df_vendas, duplicatas],
+    ignore_index=True
+)
 
     return df_vendas
 
@@ -81,6 +89,7 @@ def extrair():
 
     Faker.seed(42)
     random.seed(42)
+    np.random.seed(42)
 
     df_clientes = extrair_clientes()
     df_vendas = extrair_vendas(df_clientes)
@@ -90,6 +99,18 @@ def extrair():
 
     print(f'Clientes: {len(df_clientes)}')
     print(f'Vendas: {len(df_vendas)}')
+    
+    print('\nValores nulos em clientes:')
+    print(df_clientes.isna().sum())
+
+    print('\nValores nulos em vendas:')
+    print(df_vendas.isna().sum())
+
+    print('\nVendas duplicadas:')
+    print(df_vendas.duplicated().sum())
+
+    print('\nDistribuição dos status:')
+    print(df_vendas['status'].value_counts())
     
     
 if __name__ == '__main__':
