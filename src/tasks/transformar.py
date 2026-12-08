@@ -50,8 +50,17 @@ def transformar():
     df_clientes = pd.read_csv('data/clientes.csv')
     df_vendas = pd.read_csv('data/vendas.csv')
 
-    print(df_clientes.info())
-    print(df_vendas.info())
+    df_clientes = limpar_clientes(df_clientes)
+    df_vendas = limpar_vendas(df_vendas)
+
+    df = integrar_dados(df_clientes, df_vendas)
+    df = enriquecer_dados(df)
+
+    df.to_csv('data/stage.csv', index=False)
+
+    print(f'Registros processados: {len(df)}')
+    print(df.head())
+    print(df.dtypes)
 
 
 if __name__ == '__main__':
