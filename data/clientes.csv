@@ -75,7 +75,7 @@ id_cliente,nome,email,estado
 74,Dr. Oliver Araújo,lauragomes@example.net,RR
 75,Mateus Mendes,fogacaana-cecilia@example.com,TO
 76,Zoe Souza,mariahcamara@example.com,PA
-77,Ana Gomes,jade27@example.org,RN
+77,Ana Gomes,,RN
 78,Amanda Gonçalves,barrosliz@example.org,PB
 79,Benicio da Luz,nduarte@example.com,MT
 80,Dr. João Lucas Sá,fda-cunha@example.com,AC
@@ -100,7 +100,7 @@ id_cliente,nome,email,estado
 99,Larissa Brito,ana-carolinada-conceicao@example.com,CE
 100,Anthony Gabriel Santos,yanaparecida@example.org,PI
 101,Davi Lucas Porto,acaldeira@example.net,MA
-102,Pietra Macedo,leo04@example.com,AM
+102,Pietra Macedo,,AM
 103,Murilo Mendonça,oliveiracaue@example.org,BA
 104,Liz Barros,isaacnovais@example.com,RN
 105,Heloisa Vasconcelos,cmachado@example.com,RJ
@@ -135,7 +135,7 @@ id_cliente,nome,email,estado
 134,Sra. Anna Liz Farias,odias@example.net,SP
 135,Ágatha Andrade,da-costaalicia@example.org,SC
 136,Pedro Henrique Brito,macedolucas-gabriel@example.net,MA
-137,Augusto Duarte,da-rochaelisa@example.com,PA
+137,Augusto Duarte,,PA
 138,Joaquim Moura,rnunes@example.org,CE
 139,Bruno Pimenta,rpinto@example.org,PR
 140,Cecília da Conceição,qporto@example.com,GO
@@ -173,7 +173,7 @@ id_cliente,nome,email,estado
 172,Maria Liz Leão,diasleticia@example.com,RO
 173,Marcelo Cassiano,fazevedo@example.org,AP
 174,Aylla Souza,jose-pedro80@example.net,PI
-175,Luísa Rios,jesusdaniela@example.net,SP
+175,Luísa Rios,,SP
 176,Ana Júlia da Paz,clarice19@example.net,DF
 177,Rodrigo Câmara,ferreiraemilly@example.org,SP
 178,Henry Gabriel Lima,pereiravitor@example.org,CE
@@ -209,7 +209,7 @@ id_cliente,nome,email,estado
 208,Dr. Gael Câmara,leonardobarbosa@example.com,SE
 209,Thiago Vargas,ribeirobarbara@example.net,BA
 210,Maria Flor Cassiano,luiz-miguelsales@example.net,SE
-211,Pedro Lucas Aparecida,rfonseca@example.net,ES
+211,Pedro Lucas Aparecida,,ES
 212,Larissa Sá,ida-conceicao@example.org,MA
 213,Evelyn Freitas,xmartins@example.com,SP
 214,Sarah Moura,mcastro@example.net,BA
@@ -234,7 +234,7 @@ id_cliente,nome,email,estado
 233,Dr. Murilo Souza,vgomes@example.org,PR
 234,Sra. Maria Eduarda Moreira,enzo61@example.com,RN
 235,Yago da Rocha,gustavo15@example.net,MA
-236,Pietro Pereira,scavalcante@example.com,MS
+236,Pietro Pereira,,MS
 237,Ana Cecília Siqueira,luara40@example.org,RO
 238,Maria Luiza Fonseca,bentocasa-grande@example.net,RO
 239,Ana Beatriz Cardoso,da-costaemanuelly@example.com,MG
@@ -279,7 +279,7 @@ id_cliente,nome,email,estado
 278,Valentim Costela,maria-liz86@example.com,CE
 279,Yasmin Fernandes,vinicius97@example.org,ES
 280,Kaique Câmara,alicia37@example.com,PR
-281,Dr. João Pedro Campos,wgoncalves@example.org,MA
+281,Dr. João Pedro Campos,,MA
 282,João Pedro Silva,ferreiraluisa@example.net,GO
 283,Sra. Hadassa Costa,yago21@example.net,SC
 284,Isabella da Cruz,riossofia@example.org,RS
@@ -318,7 +318,7 @@ id_cliente,nome,email,estado
 317,Dr. Vinicius Dias,jjesus@example.com,MG
 318,Vitor Gabriel Melo,raelda-rosa@example.net,BA
 319,Ana Laura Novais,jleao@example.net,BA
-320,Isabelly da Cunha,biancaramos@example.org,PB
+320,Isabelly da Cunha,,PB
 321,Sr. Vitor Gabriel Silveira,cauada-mata@example.com,RO
 322,Ana Cecília Barbosa,pedro-henriquemendes@example.org,MT
 323,Anthony Gabriel Cunha,isaacsouza@example.com,ES
@@ -370,7 +370,7 @@ id_cliente,nome,email,estado
 369,Diego Ferreira,caroline73@example.net,PR
 370,Dr. Calebe Macedo,edias@example.com,AL
 371,Srta. Alícia Fernandes,rochalucas@example.net,ES
-372,Emanuella Novaes,biancanovais@example.com,PB
+372,Emanuella Novaes,,PB
 373,Nathan Pires,marceloporto@example.net,PA
 374,Ana Sousa,manuellapastor@example.com,MG
 375,Heitor Costela,davi-lucas91@example.net,CE
@@ -410,7 +410,7 @@ id_cliente,nome,email,estado
 409,Marcela Lima,joao-lucas34@example.net,AP
 410,Yuri Peixoto,benjamim43@example.net,RN
 411,Esther Souza,pda-rocha@example.org,SE
-412,Thales Gomes,da-costamelina@example.net,RN
+412,Thales Gomes,,RN
 413,Vinícius Albuquerque,anna-liz26@example.net,PA
 414,Sr. Ravy Vargas,almeidadavi-luiz@example.org,GO
 415,Asafe Araújo,smontenegro@example.net,RR
@@ -512,7 +512,7 @@ id_cliente,nome,email,estado
 511,Srta. Sara da Rocha,larissa66@example.net,AL
 512,Esther Fernandes,sophieporto@example.com,RO
 513,Dr. Enzo Gabriel Ribeiro,ana-beatrizbrito@example.com,BA
-514,Sra. Emilly Rodrigues,felipe35@example.org,SC
+514,Sra. Emilly Rodrigues,,SC
 515,Otto Viana,esther49@example.com,PB
 516,Ravy Aragão,melomathias@example.net,AM
 517,Maria Helena Moura,julia02@example.org,DF
@@ -520,13 +520,13 @@ id_cliente,nome,email,estado
 519,Levi Porto,abreumarcela@example.com,DF
 520,Emanuel Mendonça,cardosoluara@example.net,PA
 521,Mariane Mendes,cabreu@example.net,DF
-522,Sra. Alice Duarte,arthur-miguelrocha@example.org,RS
+522,Sra. Alice Duarte,,RS
 523,Srta. Heloisa Sales,ana-livia21@example.com,PE
 524,Lorena Cavalcante,aparecidaana-cecilia@example.com,PB
 525,Dra. Valentina Fernandes,irodrigues@example.com,PR
 526,Sr. Enzo Guerra,da-conceicaopietro@example.net,BA
 527,Antônio Pastor,josuefonseca@example.net,RS
-528,Marcos Vinicius Porto,sophie90@example.net,AL
+528,Marcos Vinicius Porto,,AL
 529,Bianca Rezende,aragaoigor@example.com,PB
 530,Camila Novaes,maria-julia23@example.net,RO
 531,Alexia da Rosa,gribeiro@example.net,PE
@@ -548,7 +548,7 @@ id_cliente,nome,email,estado
 547,Lucca Moreira,lopestheo@example.com,MS
 548,Maria Isis Cassiano,albuquerquelevi@example.net,PR
 549,Eloah Barbosa,pduarte@example.com,GO
-550,Thiago Câmara,pguerra@example.org,PB
+550,Thiago Câmara,,PB
 551,Melissa Borges,umachado@example.org,PR
 552,Dra. Allana Caldeira,cjesus@example.net,PI
 553,Caleb Vieira,nicole83@example.net,RO
@@ -625,7 +625,7 @@ id_cliente,nome,email,estado
 624,Henry Jesus,luiz-otaviopinto@example.net,PE
 625,Enzo Silveira,maria99@example.org,ES
 626,Maria Isis Cardoso,almeidanathan@example.net,PE
-627,Mariah Cassiano,cavalcantimaria-laura@example.net,RN
+627,Mariah Cassiano,,RN
 628,Vitor Montenegro,borgesmaria-luisa@example.net,BA
 629,Ágatha Abreu,amoreira@example.com,AL
 630,Dra. Mariane da Conceição,xvieira@example.com,MS
@@ -635,7 +635,7 @@ id_cliente,nome,email,estado
 634,Dr. Luiz Miguel Caldeira,leticiarezende@example.net,GO
 635,Vitor Gabriel Lima,yuri63@example.com,PI
 636,Rafaela Cavalcanti,maria-sophia44@example.net,MS
-637,Sra. Cecilia Ribeiro,souzaraul@example.com,SE
+637,Sra. Cecilia Ribeiro,,SE
 638,Srta. Beatriz Cunha,vviana@example.net,RN
 639,Dra. Ana Júlia Castro,aporto@example.org,TO
 640,Ravy Peixoto,eborges@example.com,ES
@@ -659,7 +659,7 @@ id_cliente,nome,email,estado
 658,Thales Pimenta,teixeiravitoria@example.org,PR
 659,Dr. Thales Oliveira,mariane28@example.com,MG
 660,Davi Lucas Aragão,imendes@example.org,PE
-661,Dr. Erick Marques,sampaiorafaela@example.com,MT
+661,Dr. Erick Marques,,MT
 662,Srta. Alice Rocha,gabriellypacheco@example.org,MT
 663,Dr. Francisco Novaes,renan47@example.net,MT
 664,Sr. Theo Lima,larissasampaio@example.com,MS
@@ -677,7 +677,7 @@ id_cliente,nome,email,estado
 676,Stephany Machado,lcavalcante@example.org,BA
 677,Srta. Isis Souza,costelalucas-gabriel@example.com,AM
 678,Benício Melo,alvesisabella@example.net,SP
-679,Cauã da Luz,enzo-gabrielrezende@example.com,MA
+679,Cauã da Luz,,MA
 680,Josué Sousa,luisa22@example.net,TO
 681,Arthur Andrade,aylla77@example.net,GO
 682,Melina Carvalho,maria-alicepires@example.net,RS
@@ -736,10 +736,10 @@ id_cliente,nome,email,estado
 735,Sr. Eduardo Aragão,wmachado@example.net,RJ
 736,Ayla Câmara,yda-rocha@example.com,BA
 737,Lucca Barros,voliveira@example.org,PI
-738,Julia Barros,bmontenegro@example.net,BA
+738,Julia Barros,,BA
 739,Rodrigo Novais,mariahgoncalves@example.net,RJ
 740,Vinicius da Cruz,diegoda-mata@example.com,MT
-741,Aurora Camargo,xlima@example.com,DF
+741,Aurora Camargo,,DF
 742,Dr. Apollo Vargas,lucca59@example.com,RN
 743,Pedro Lucas Aparecida,murilorodrigues@example.com,BA
 744,Srta. Brenda Sousa,da-cruzjuan@example.com,AC
@@ -760,7 +760,7 @@ id_cliente,nome,email,estado
 759,Eduarda Dias,novaissophia@example.net,AM
 760,Liam Casa Grande,teixeiraantonella@example.com,PA
 761,Pedro Miguel Souza,kevin31@example.org,CE
-762,João Felipe Pereira,ravida-conceicao@example.net,AC
+762,João Felipe Pereira,,AC
 763,Sr. Rhavi Carvalho,psilva@example.com,CE
 764,Rebeca Melo,luancorreia@example.org,AL
 765,Alice da Mata,vcamara@example.net,DF
@@ -810,7 +810,7 @@ id_cliente,nome,email,estado
 809,João Guilherme Camargo,pintoolivia@example.org,DF
 810,Marcela Novaes,vitor-hugo24@example.net,ES
 811,Brayan das Neves,valentina70@example.org,AC
-812,Ana Julia Caldeira,faragao@example.com,MG
+812,Ana Julia Caldeira,,MG
 813,Pietro Pimenta,ana-livia53@example.net,SP
 814,Yasmin Barros,inunes@example.org,TO
 815,Sra. Aylla Marques,maria-flor73@example.org,BA
@@ -858,7 +858,7 @@ id_cliente,nome,email,estado
 857,Sra. Isis Correia,alvesfrancisco@example.org,RN
 858,Helena Peixoto,santosisaque@example.org,RN
 859,Marcos Vinicius Ribeiro,henrysampaio@example.org,GO
-860,Ravi Lucca Ribeiro,portomaria@example.com,SP
+860,Ravi Lucca Ribeiro,,SP
 861,Luna da Cunha,diogoda-mota@example.org,MG
 862,Lívia Araújo,vinicius27@example.org,PR
 863,Matteo Cavalcanti,jcaldeira@example.net,SP
@@ -882,7 +882,7 @@ id_cliente,nome,email,estado
 881,Augusto Pastor,brunaazevedo@example.org,GO
 882,Oliver Cavalcante,lucas73@example.net,AL
 883,Carlos Eduardo Vieira,kvasconcelos@example.org,PR
-884,André Abreu,felipesantos@example.net,RJ
+884,André Abreu,,RJ
 885,Oliver Sales,isales@example.org,BA
 886,Júlia Moreira,pjesus@example.org,RN
 887,Srta. Emilly Silva,fpimenta@example.net,TO
@@ -898,10 +898,10 @@ id_cliente,nome,email,estado
 897,Pedro Henrique Casa Grande,mariacavalcanti@example.com,MS
 898,Raul Silveira,elisada-mata@example.org,MT
 899,Arthur Gabriel Sales,da-motajoao-gabriel@example.org,PB
-900,Mariah Cavalcante,pedro-lucas49@example.org,SE
+900,Mariah Cavalcante,,SE
 901,Eloá Oliveira,erickjesus@example.net,PR
 902,Renan Martins,arthur63@example.org,MT
-903,Hellena Pastor,anthonyleao@example.org,AL
+903,Hellena Pastor,,AL
 904,Sofia Andrade,zmoura@example.com,SE
 905,Srta. Milena Monteiro,enzonovais@example.org,RR
 906,Sra. Helena Cardoso,ana-carolina31@example.org,PR
@@ -937,7 +937,7 @@ id_cliente,nome,email,estado
 936,Sr. João Miguel Ferreira,ana-liz78@example.org,DF
 937,Sra. Maria Vitória Macedo,luan66@example.org,TO
 938,Aurora Casa Grande,ana-juliamelo@example.net,MT
-939,Marcos Vinicius Borges,jesusyago@example.com,CE
+939,Marcos Vinicius Borges,,CE
 940,Nicole Santos,murilocirino@example.com,MA
 941,Rebeca Aparecida,ana-julia78@example.net,PB
 942,Apollo Vieira,cassianovinicius@example.com,RS
@@ -946,7 +946,7 @@ id_cliente,nome,email,estado
 945,Rafaela Nunes,oda-luz@example.net,PR
 946,Srta. Maria Fernanda Moraes,da-luzluan@example.net,AL
 947,Liam Martins,eduardacastro@example.org,GO
-948,Dr. Luiz Henrique Aragão,ana81@example.net,DF
+948,Dr. Luiz Henrique Aragão,,DF
 949,Emilly Teixeira,peixotolucas-gabriel@example.net,MT
 950,Dr. João Gabriel Rodrigues,gael89@example.com,TO
 951,Anthony Gabriel Carvalho,esther76@example.com,CE
@@ -972,7 +972,7 @@ id_cliente,nome,email,estado
 971,Antonella Campos,isabelaguerra@example.net,RJ
 972,Enzo Gabriel Azevedo,miguel53@example.net,MG
 973,Igor Lima,wda-mota@example.net,SP
-974,Júlia Sá,efogaca@example.net,RN
+974,Júlia Sá,,RN
 975,Raquel Moraes,juan71@example.org,GO
 976,Sara da Conceição,bentobrito@example.net,AL
 977,Theo Rocha,cavalcantigiovanna@example.net,RO
@@ -985,7 +985,7 @@ id_cliente,nome,email,estado
 984,Ágatha Oliveira,jmelo@example.org,PE
 985,Matteo da Luz,ypastor@example.net,RO
 986,Dr. Lorenzo Araújo,pastorcaleb@example.org,TO
-987,Dr. Apollo Teixeira,gabrielly16@example.com,MS
+987,Dr. Apollo Teixeira,,MS
 988,Marcela Araújo,thalesda-costa@example.net,MA
 989,Antonella Sales,das-nevesian@example.com,CE
 990,Vitor Gabriel Duarte,marqueslavinia@example.net,PE
