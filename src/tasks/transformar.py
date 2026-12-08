@@ -21,6 +21,30 @@ def limpar_vendas(df):
     return df
 
 
+def integrar_dados(df_clientes, df_vendas):
+
+    df = pd.merge(
+        df_vendas,
+        df_clientes,
+        on='id_cliente',
+        how='inner'
+    )
+
+    return df
+
+
+def enriquecer_dados(df):
+
+    df['valor_total'] = (
+        df['quantidade'] * df['preco_unitario']
+    ).round(2)
+
+    df['ano'] = df['data_venda'].dt.year
+    df['mes'] = df['data_venda'].dt.month
+
+    return df
+
+
 def transformar():
 
     df_clientes = pd.read_csv('data/clientes.csv')
