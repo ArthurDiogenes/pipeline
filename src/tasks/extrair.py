@@ -5,7 +5,7 @@ from datetime import date
 
 fake = Faker('pt_BR')
 
-#Função para gerar clientes
+#Função para gerar clientes com imperfeições intencionais
 def extrair_clientes(n=1000):
     clientes = []
 
@@ -19,7 +19,12 @@ def extrair_clientes(n=1000):
 
         clientes.append(cliente)
 
-    return pd.DataFrame(clientes)
+    df_clientes = pd.DataFrame(clientes)
+
+    indices = df_clientes.sample(frac=0.03).index
+    df_clientes.loc[indices, 'email'] = None
+
+    return df_clientes
 
 #Função para gerar vendas
 def extrair_vendas(df_clientes, n=10000):
@@ -63,7 +68,12 @@ def extrair_vendas(df_clientes, n=10000):
 
         vendas.append(venda)
 
-    return pd.DataFrame(vendas)
+    df_vendas = pd.DataFrame(vendas)
+
+    indices = df_vendas.sample(frac=0.005).index
+    df_vendas.loc[indices, 'quantidade'] = None
+
+    return df_vendas
 
 
 #Função para extrair os dados geras e converte-los em .csv
