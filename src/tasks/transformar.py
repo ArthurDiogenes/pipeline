@@ -61,6 +61,16 @@ def transformar():
     print(f'Registros processados: {len(df)}')
     print(df.head())
     print(df.dtypes)
+    
+    #Validando correções
+    print('\nValores nulos:')
+    print(df.isna().sum())
+
+    print('\nRegistros duplicados:')
+    print(df.duplicated().sum())
+
+    print('\nIDs de vendas duplicados:')
+    print(df['id_venda'].duplicated().sum())
 
 
 if __name__ == '__main__':
