@@ -46,6 +46,21 @@ def enriquecer_dados(df):
     return df
 
 
+def validar_transformacao(df):
+
+    if df.empty:
+        raise ValueError('DataFrame vazio após transformação.')
+
+    if df.isna().any().any():
+        raise ValueError('Existem valores nulos após transformação.')
+
+    if df['id_venda'].duplicated().any():
+        raise ValueError('Existem IDs de vendas duplicados.')
+
+    if (df['quantidade'] <= 0).any():
+        raise ValueError('Existem quantidades inválidas.')
+
+
 def transformar():
 
     df_clientes = pd.read_csv('data/clientes.csv')
@@ -56,6 +71,8 @@ def transformar():
 
     df = integrar_dados(df_clientes, df_vendas)
     df = enriquecer_dados(df)
+    
+    validar_transformacao(df)
 
     df.to_csv('data/stage.csv', index=False)
 
