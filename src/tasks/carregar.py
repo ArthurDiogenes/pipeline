@@ -3,7 +3,7 @@ import pandas as pd
 
 def filtrar_vendas(df):
     
-    df = df['status'] == ['Concluída']
+    df = df[df['status'] == 'Concluída']
     return df
 
 
@@ -61,3 +61,7 @@ def carregar():
 
     print('\nRelatório de produtos:')
     print(relatorio_produtos)
+    
+    
+if __name__ == '__main__':
+    carregar()
