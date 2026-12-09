@@ -19,6 +19,7 @@ def gerar_relatorio_mensal(df):
 
     return relatorio.round(2)
 
+
 def gerar_relatorio_produtos(df):
 
     relatorio = df.groupby('produto').agg(
@@ -34,3 +35,29 @@ def gerar_relatorio_produtos(df):
     )
 
     return relatorio.round(2)
+
+
+def carregar():
+
+    df = pd.read_csv('data/stage.csv')
+
+    df = filtrar_vendas(df)
+
+    relatorio_mensal = gerar_relatorio_mensal(df)
+    relatorio_produtos = gerar_relatorio_produtos(df)
+
+    relatorio_mensal.to_csv(
+        'data/output.csv', index=False
+    )
+
+    relatorio_produtos.to_csv(
+        'data/output_produtos.csv', index=False
+    )
+
+    print(f'Vendas concluídas: {len(df)}')
+
+    print('\nRelatório mensal:')
+    print(relatorio_mensal)
+
+    print('\nRelatório de produtos:')
+    print(relatorio_produtos)
