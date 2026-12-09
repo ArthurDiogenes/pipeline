@@ -1,4 +1,5 @@
 import pandas as pd
+from task import Task
 
 
 def filtrar_vendas(df):
@@ -63,5 +64,10 @@ def carregar():
     print(relatorio_produtos)
     
     
-if __name__ == '__main__':
-    carregar()
+class Carregar(Task):
+
+    def __init__(self):
+        super().__init__('Carregar')
+
+    def executar(self):
+        carregar()
