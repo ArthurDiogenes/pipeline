@@ -19,3 +19,18 @@ def gerar_relatorio_mensal(df):
 
     return relatorio.round(2)
 
+def gerar_relatorio_produtos(df):
+
+    relatorio = df.groupby('produto').agg(
+        faturamento=('valor_total', 'sum'),
+        total_vendas=('id_venda', 'count'),
+        unidades_vendidas=('quantidade', 'sum'),
+        ticket_medio=('valor_total', 'mean')
+    ).reset_index()
+
+    relatorio = relatorio.sort_values(
+        by='faturamento',
+        ascending=False
+    )
+
+    return relatorio.round(2)
