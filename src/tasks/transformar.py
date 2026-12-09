@@ -1,4 +1,5 @@
 import pandas as pd
+from task import Task
 
 
 def limpar_clientes(df):
@@ -73,5 +74,10 @@ def transformar():
     print(df['id_venda'].duplicated().sum())
 
 
-if __name__ == '__main__':
-    transformar()
+class Transformar(Task):
+
+    def __init__(self):
+        super().__init__('Transformar')
+
+    def executar(self):
+        transformar()
