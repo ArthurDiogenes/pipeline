@@ -85,6 +85,17 @@ def extrair_vendas(df_clientes, n=10000):
     return df_vendas
 
 
+def validar_extracao(df_clientes, df_vendas):
+
+    total = len(df_clientes) + len(df_vendas)
+
+    if total < 10000:
+        raise ValueError('Quantidade insuficiente de registros.')
+
+    if not df_vendas['id_cliente'].isin(df_clientes['id_cliente']).all():
+        raise ValueError('Existem vendas com clientes inexistentes.')
+
+
 #Função para extrair os dados geras e converte-los em .csv
 def extrair():
 
@@ -94,6 +105,8 @@ def extrair():
 
     df_clientes = extrair_clientes()
     df_vendas = extrair_vendas(df_clientes)
+    
+    validar_extracao(df_clientes, df_vendas)
 
     df_clientes.to_csv('data/clientes.csv', index=False)
     df_vendas.to_csv('data/vendas.csv', index=False)
