@@ -38,6 +38,30 @@ def gerar_relatorio_produtos(df):
     return relatorio.round(2)
 
 
+def validar_carga(df, relatorio_mensal, relatorio_produtos):
+
+    if df.empty:
+        raise ValueError('Nenhuma venda concluída encontrada.')
+
+    original = round(df['valor_total'].sum(), 2)
+
+    mensal = round(relatorio_mensal['faturamento'].sum(), 2)
+
+    produtos = round(relatorio_produtos['faturamento'].sum(), 2)
+
+    if not (original == mensal == produtos):
+        raise ValueError('Inconsistência no faturamento.')
+
+    if not (
+        len(df)
+        == relatorio_mensal['total_vendas'].sum()
+        == relatorio_produtos['total_vendas'].sum()
+    ):
+        raise ValueError('Inconsistência na quantidade de vendas.')
+    
+    
+
+
 def carregar():
 
     df = pd.read_csv('data/stage.csv')
@@ -46,6 +70,8 @@ def carregar():
 
     relatorio_mensal = gerar_relatorio_mensal(df)
     relatorio_produtos = gerar_relatorio_produtos(df)
+    
+    validar_carga(df, relatorio_mensal, relatorio_produtos)
 
     relatorio_mensal.to_csv(
         'data/output.csv', index=False
@@ -62,7 +88,6 @@ def carregar():
 
     print('\nRelatório de produtos:')
     print(relatorio_produtos)
-    
     
 class Carregar(Task):
 
