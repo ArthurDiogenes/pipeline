@@ -3,6 +3,7 @@ import pandas as pd
 import random
 from datetime import date
 import numpy as np
+from task import Task
 
 fake = Faker('pt_BR')
 
@@ -112,6 +113,12 @@ def extrair():
     print('\nDistribuição dos status:')
     print(df_vendas['status'].value_counts())
     
-    
-if __name__ == '__main__':
-    extrair()
+
+# POO
+class Extrair(Task):
+
+    def __init__(self):
+        super().__init__('Extrair')
+
+    def executar(self):
+        extrair()
