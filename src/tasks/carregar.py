@@ -59,8 +59,6 @@ def validar_carga(df, relatorio_mensal, relatorio_produtos):
     ):
         raise ValueError('Inconsistência na quantidade de vendas.')
     
-    
-
 
 def carregar():
 
