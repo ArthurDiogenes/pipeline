@@ -1,5 +1,7 @@
 from task import Task
 
+class PipelineError(Exception):
+    pass
 
 class Pipeline:
 
@@ -15,6 +17,13 @@ class Pipeline:
 
             print(f'\nExecutando tarefa: {tarefa.nome}')
 
-            tarefa.executar()
+            try:
+                tarefa.executar()
 
-            print(f'Tarefa {tarefa.nome} finalizada com sucesso.')
+            except Exception as e:
+                raise PipelineError(
+                    f'Erro na tarefa {tarefa.nome}: {e}'
+                ) from e
+
+            else:
+                print(f'Tarefa {tarefa.nome} finalizada com sucesso.')
