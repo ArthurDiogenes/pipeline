@@ -1,6 +1,6 @@
 import pandas as pd
 from task import Task
-
+from utils.logger import registrar_execucao
 
 def limpar_clientes(df):
 
@@ -96,5 +96,6 @@ class Transformar(Task):
     def __init__(self):
         super().__init__('Transformar')
 
+    @registrar_execucao
     def executar(self):
         transformar()

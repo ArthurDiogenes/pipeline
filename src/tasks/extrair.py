@@ -4,6 +4,7 @@ import random
 from datetime import date
 import numpy as np
 from task import Task
+from utils.logger import registrar_execucao
 
 fake = Faker('pt_BR')
 
@@ -133,5 +134,6 @@ class Extrair(Task):
     def __init__(self):
         super().__init__('Extrair')
 
+    @registrar_execucao
     def executar(self):
         extrair()

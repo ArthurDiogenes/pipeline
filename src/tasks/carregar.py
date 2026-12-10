@@ -1,5 +1,6 @@
 import pandas as pd
 from task import Task
+from utils.logger import registrar_execucao
 
 
 def filtrar_vendas(df):
@@ -92,5 +93,6 @@ class Carregar(Task):
     def __init__(self):
         super().__init__('Carregar')
 
+    @registrar_execucao
     def executar(self):
         carregar()
