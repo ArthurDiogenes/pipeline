@@ -1,3 +1,4 @@
+from pathlib import Path
 from pipeline import Pipeline
 from tasks.extrair import Extrair
 from tasks.transformar import Transformar
@@ -6,6 +7,8 @@ from utils.logger import configurar_logging
 
 
 def main():
+
+    Path('data').mkdir(exist_ok=True)
 
     configurar_logging()
 
