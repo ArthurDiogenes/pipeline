@@ -1,6 +1,6 @@
 # Pipeline ETL — E-commerce
 
-Projeto desenvolvido para a disciplina de Linguagens de Programação da pós-graduação em Engenharia de Dados da Universidade de Fortaleza (UNIFOR).
+Projeto desenvolvido para a pós-graduação em Engenharia de Dados da Universidade de Fortaleza (UNIFOR).
 
 ## Objetivo
 
@@ -14,7 +14,6 @@ O projeto aplica conceitos de modularização, programação orientada a objetos
 - Pandas
 - NumPy
 - Faker
-- Git e GitHub
 
 ## Etapas do pipeline
 
