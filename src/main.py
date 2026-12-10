@@ -2,9 +2,12 @@ from pipeline import Pipeline
 from tasks.extrair import Extrair
 from tasks.transformar import Transformar
 from tasks.carregar import Carregar
+from utils.logger import configurar_logging
 
 
 def main():
+
+    configurar_logging()
 
     pipeline = Pipeline()
 
