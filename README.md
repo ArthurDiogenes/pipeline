@@ -154,5 +154,4 @@ Os arquivos de dados e logs são gerados localmente durante a execução do pipe
 
 - Instituição: Universidade de Fortaleza — UNIFOR
 - Curso: Pós-graduação em Engenharia de Dados
-- Disciplina: Linguagens de Programação
 - Professor: Ms. Alex Lima
