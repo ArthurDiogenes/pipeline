@@ -1,3 +1,12 @@
+# Ambiente virtual
 .venv/
+
+# Cache do Python
 __pycache__/
 *.pyc
+
+# Dados gerados pelo pipeline
+data/*.csv
+
+# Logs de execução
+logs/*.log
